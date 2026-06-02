@@ -1,0 +1,24 @@
+# Secrets & credentials
+local.settings.json
+keys/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.python_packages/
+
+# Azure Functions
+bin/
+obj/
+.azure/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

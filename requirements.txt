@@ -1,0 +1,5 @@
+azure-functions
+azure-servicebus>=7.11.0
+snowflake-connector-python>=3.6.0
+snowflake-ingest>=1.0.0
+cryptography>=41.0.0

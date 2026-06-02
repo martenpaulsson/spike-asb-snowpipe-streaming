@@ -1,0 +1,21 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+
+    "ASB_CONNECTION_STRING": "Endpoint=sb://<your-namespace>.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=<your-key>",
+    "ASB_QUEUE_NAME": "spike-events",
+
+    "SNOWFLAKE_ACCOUNT": "<your-account-identifier>",
+    "SNOWFLAKE_USER": "<your-snowflake-username>",
+    "SNOWFLAKE_PRIVATE_KEY_PATH": "keys/snowflake_key.p8",
+    "SNOWFLAKE_DATABASE": "LT_DB",
+    "SNOWFLAKE_SCHEMA": "SPIKE_ASB",
+    "SNOWFLAKE_TABLE": "RAW_EVENTS",
+    "SNOWFLAKE_ROLE": "SYSADMIN",
+    "SNOWFLAKE_WAREHOUSE": "<your-warehouse>",
+
+    "SNOWPIPE_CHANNEL_NAME": "SPIKE_ASB_CHANNEL_01"
+  }
+}
